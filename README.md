@@ -1,4 +1,4 @@
-🌱 Mini-Projet : Gestion évolutive d’une clientèle bancaire
+#🌱 Mini-Projet : Gestion évolutive d’une clientèle bancaire
 [Exercice 1] Création et gestion d’une liste de clients
 Contexte métier
 Vous travaillez pour une banque qui souhaite moderniser son système de gestion de clientèle. La première étape consiste à modéliser les clients et permettre leur gestion en mémoire.
