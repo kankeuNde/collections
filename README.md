@@ -148,3 +148,4 @@ Au fil des exercices, vous obtenez un code :
 • Testé (CI/CD, couverture, gestion des erreurs),
 • Industriel (usage des patterns adaptés, de l’injection, du logging, etc.).
 N'hésitez pas à demander un exemple d’implémentation pour un des exercices ou des exemples de tests JUnit concrets pour démarrer efficacement !
+
